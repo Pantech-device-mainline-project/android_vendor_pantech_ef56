@@ -16,13 +16,13 @@
 
 PRODUCT_COPY_FILES += \
     vendor/pantech/ef56/proprietary/vendor/bin/sensors.qcom:system/vendor/bin/sensors.qcom \
-    vendor/pantech/ef56/proprietary/vendor/etc/firmware/venus.b02:system/vendor/firmware/venus.b02 \
-    vendor/pantech/ef56/proprietary/vendor/etc/firmware/venus.b03:system/vendor/firmware/venus.b03 \
-    vendor/pantech/ef56/proprietary/vendor/etc/firmware/venus.b04:system/vendor/firmware/venus.b04 \
-    vendor/pantech/ef56/proprietary/vendor/etc/firmware/venus.mbn:system/vendor/firmware/venus.mbn \
-    vendor/pantech/ef56/proprietary/vendor/etc/firmware/venus.mdt:system/vendor/firmware/venus.mdt \
-    vendor/pantech/ef56/proprietary/vendor/etc/firmware/venus.b00:system/vendor/firmware/venus.b00 \
-    vendor/pantech/ef56/proprietary/vendor/etc/firmware/venus.b01:system/vendor/firmware/venus.b01 \
+    vendor/pantech/ef56/proprietary/vendor/firmware/venus.b02:system/vendor/firmware/venus.b02 \
+    vendor/pantech/ef56/proprietary/vendor/firmware/venus.b03:system/vendor/firmware/venus.b03 \
+    vendor/pantech/ef56/proprietary/vendor/firmware/venus.b04:system/vendor/firmware/venus.b04 \
+    vendor/pantech/ef56/proprietary/vendor/firmware/venus.mbn:system/vendor/firmware/venus.mbn \
+    vendor/pantech/ef56/proprietary/vendor/firmware/venus.mdt:system/vendor/firmware/venus.mdt \
+    vendor/pantech/ef56/proprietary/vendor/firmware/venus.b00:system/vendor/firmware/venus.b00 \
+    vendor/pantech/ef56/proprietary/vendor/firmware/venus.b01:system/vendor/firmware/venus.b01 \
     vendor/pantech/ef56/proprietary/lib/libsnsutils.so:system/lib/libsnsutils.so \
     vendor/pantech/ef56/proprietary/vendor/lib/libmmcamera2_c2d_module.so:system/vendor/lib/libmmcamera2_c2d_module.so \
     vendor/pantech/ef56/proprietary/vendor/lib/libmmcamera_hi256.so:system/vendor/lib/libmmcamera_hi256.so \
